@@ -1,0 +1,19 @@
+ÉLAN — application web installable (PWA)
+
+Contenu :
+- index.html : ton planning, préparé pour l’installation
+- manifest.webmanifest : nom, icônes et mode application
+- sw.js : cache hors ligne de base
+- icons/ : icônes Android
+
+Publication :
+1. Décompresse ce ZIP.
+2. Téléverse TOUS les éléments contenus dans le dossier elan-pwa à la racine d’un dépôt GitHub.
+3. Dans GitHub : Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Attends la publication, puis ouvre l’URL HTTPS GitHub Pages sur Android avec Chrome.
+5. Menu ⋮ > Installer l’application (ou Ajouter à l’écran d’accueil).
+
+Important :
+- Le site sera public si le dépôt GitHub Pages est public.
+- Les données du planning sont stockées dans le navigateur de chaque appareil (localStorage) : elles ne se synchronisent pas automatiquement entre PC et téléphone.
+- Les données déjà saisies sur le PC ne sont pas transférées automatiquement.

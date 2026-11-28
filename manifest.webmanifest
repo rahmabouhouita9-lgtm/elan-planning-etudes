@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Élan – planning d’études",
+  "short_name": "Élan",
+  "description": "Ton planning d’études : tâches, calendrier, allemand et sessions de concentration.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f1fa",
+  "theme_color": "#6a4cf0",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
